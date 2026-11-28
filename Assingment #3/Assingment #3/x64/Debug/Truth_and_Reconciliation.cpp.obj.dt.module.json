@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Assingment #3\\x64\\Debug\\Truth_and_Reconciliation.obj",
+            "outputs": [
+                "Assingment #3\\x64\\Debug\\Truth_and_Reconciliation.cpp.obj.dt.module.json",
+                "Assingment #3\\x64\\Debug\\Truth_and_Reconciliation.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

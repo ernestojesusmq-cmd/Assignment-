@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Assingment #3\\x64\\Debug\\call_to_action.obj",
+            "outputs": [
+                "Assingment #3\\x64\\Debug\\call_to_action.h.obj.dt.module.json",
+                "Assingment #3\\x64\\Debug\\call_to_action.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
